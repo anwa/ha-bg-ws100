@@ -18,8 +18,9 @@ This is an unofficial project, not affiliated with B+G E-Tech.
 
 ## Installation
 
-**HACS:** ⋮ → *Custom repositories* → `https://github.com/anwa/ha-bg-ws100`,
-type *Integration*, then install it and restart Home Assistant.
+**Marketplace:** Open *Settings → Marketplace*, select *Add from link* and
+enter `https://github.com/anwa/ha-bg-ws100`. Then open the repository in the
+list and install it.
 
 **Manually:** Copy the folder `custom_components/bg_ws100` to
 `<config>/custom_components/` and restart Home Assistant.
