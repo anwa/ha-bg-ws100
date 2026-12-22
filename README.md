@@ -1,5 +1,7 @@
 # B+G E-Tech WS100 for Home Assistant
 
+**English** | [Deutsch](https://github.com/anwa/ha-bg-ws100/blob/main/README.de.md)
+
 Reads single-phase energy meters of the B+G E-Tech WS100 series (e.g.
 WS100-1943) through a Modbus TCP gateway. Everything is set up in the UI, no
 YAML needed. The integration uses Home Assistant's shared Modbus connections:
