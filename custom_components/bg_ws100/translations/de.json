@@ -1,0 +1,98 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WS100-Zähler hinzufügen",
+        "data": {
+          "name": "Name",
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus-Adresse"
+        },
+        "data_description": {
+          "host": "IP-Adresse oder Hostname des Modbus-TCP-Wandlers, an dem der Zähler hängt.",
+          "unit_id": "Die am Zähler eingestellte Adresse, 1 bis 247."
+        }
+      },
+      "reconfigure": {
+        "title": "Verbindung ändern",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus-Adresse"
+        },
+        "data_description": {
+          "host": "IP-Adresse oder Hostname des Modbus-TCP-Wandlers, an dem der Zähler hängt.",
+          "unit_id": "Die am Zähler eingestellte Adresse, 1 bis 247."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Der Zähler antwortet nicht. Prüfe Host, Port und Modbus-Adresse.",
+      "not_ws100": "An dieser Adresse antwortet ein Gerät, aber kein WS100.",
+      "device_in_use": "Der Wandler wird bereits mit anderen Verbindungseinstellungen genutzt."
+    },
+    "abort": {
+      "already_configured": "Dieser Zähler ist bereits eingerichtet.",
+      "reconfigure_successful": "Die Verbindung wurde geändert.",
+      "wrong_meter": "An dieser Adresse antwortet ein anderer Zähler."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Abfrageintervall"
+        },
+        "data_description": {
+          "scan_interval": "Wie oft Leistung, Strom und Spannung gelesen werden. Die Energiezähler werden einmal pro Minute gelesen."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "active_energy_import": {
+        "name": "Energie Bezug"
+      },
+      "active_energy_export": {
+        "name": "Energie Einspeisung"
+      },
+      "active_energy_total": {
+        "name": "Energie gesamt"
+      },
+      "reactive_energy_import": {
+        "name": "Blindenergie Bezug"
+      },
+      "reactive_energy_export": {
+        "name": "Blindenergie Einspeisung"
+      },
+      "reactive_energy_total": {
+        "name": "Blindenergie gesamt"
+      },
+      "active_demand_import": {
+        "name": "Mittlere Leistung Bezug"
+      },
+      "active_demand_import_max": {
+        "name": "Höchste mittlere Leistung Bezug"
+      },
+      "active_demand_export": {
+        "name": "Mittlere Leistung Einspeisung"
+      },
+      "active_demand_export_max": {
+        "name": "Höchste mittlere Leistung Einspeisung"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Der Zähler antwortet nicht: {error}"
+    },
+    "not_ws100": {
+      "message": "Das Gerät an dieser Adresse ist kein WS100."
+    },
+    "wrong_meter": {
+      "message": "An dieser Adresse antwortet ein anderer Zähler. Wurde der Zähler getauscht, füge den neuen als neues Gerät hinzu."
+    }
+  }
+}

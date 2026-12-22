@@ -1,0 +1,98 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a WS100 meter",
+        "data": {
+          "name": "Name",
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus address"
+        },
+        "data_description": {
+          "host": "IP address or host name of the Modbus TCP gateway the meter is connected to.",
+          "unit_id": "The address set on the meter, from 1 to 247."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the connection",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus address"
+        },
+        "data_description": {
+          "host": "IP address or host name of the Modbus TCP gateway the meter is connected to.",
+          "unit_id": "The address set on the meter, from 1 to 247."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No answer from the meter. Check host, port and Modbus address.",
+      "not_ws100": "A device answered at this address, but it is not a WS100.",
+      "device_in_use": "The gateway is already in use with different connection settings."
+    },
+    "abort": {
+      "already_configured": "This meter is already set up.",
+      "reconfigure_successful": "The connection was changed.",
+      "wrong_meter": "A different meter answered at this address."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Reading interval"
+        },
+        "data_description": {
+          "scan_interval": "How often power, current and voltage are read. Energy counters are read once a minute."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "active_energy_import": {
+        "name": "Energy import"
+      },
+      "active_energy_export": {
+        "name": "Energy export"
+      },
+      "active_energy_total": {
+        "name": "Energy total"
+      },
+      "reactive_energy_import": {
+        "name": "Reactive energy import"
+      },
+      "reactive_energy_export": {
+        "name": "Reactive energy export"
+      },
+      "reactive_energy_total": {
+        "name": "Reactive energy total"
+      },
+      "active_demand_import": {
+        "name": "Import demand"
+      },
+      "active_demand_import_max": {
+        "name": "Maximum import demand"
+      },
+      "active_demand_export": {
+        "name": "Export demand"
+      },
+      "active_demand_export_max": {
+        "name": "Maximum export demand"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "The meter does not answer: {error}"
+    },
+    "not_ws100": {
+      "message": "The device at this address is not a WS100."
+    },
+    "wrong_meter": {
+      "message": "A different meter answered at this address. If the meter was replaced, add the new one as a new device."
+    }
+  }
+}

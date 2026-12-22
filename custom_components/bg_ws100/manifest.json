@@ -1,0 +1,14 @@
+{
+  "domain": "bg_ws100",
+  "name": "B+G E-Tech WS100",
+  "codeowners": ["@anwa"],
+  "config_flow": true,
+  "dependencies": ["modbus"],
+  "documentation": "https://github.com/anwa/ha-bg-ws100",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/anwa/ha-bg-ws100/issues",
+  "loggers": ["modbus_connection", "tmodbus"],
+  "requirements": [],
+  "version": "0.1.0"
+}
