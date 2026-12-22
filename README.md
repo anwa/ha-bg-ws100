@@ -74,3 +74,7 @@ gateway and need Python 3.14:
 pip install -r requirements-test.txt
 pytest
 ```
+
+## License
+
+[MIT](LICENSE)
